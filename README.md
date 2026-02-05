@@ -129,13 +129,12 @@ g++ main.cpp Book.cpp User.cpp Library.cpp -o library
 
 Project Structure
 
-├── main.cpp
-├── Book.h / Book.cpp
-├── User.h / User.cpp
-├── Library.h / Library.cpp
-├── tests/
-│   └── test_cases.cpp
-├── README.md
+main.cpp
+Book.h / Book.cpp
+User.h / User.cpp
+Library.h / Library.cpp
+tests/test_cases.cpp
+README.md
 
 
 Group Information
@@ -152,10 +151,4 @@ Code is written with clarity and proper commenting for easy understanding
 
 OOP principles are applied consistently throughout the project
 
-The project is suitable for future extension (e.g., file handling, GUI, database integration
-
-🔗 GitHub Repository
-
-Please find the complete source code and test files at:
-
- GitHub URL: [Insert your repository link here]
+The project is suitable for future extension
